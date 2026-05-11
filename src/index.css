@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@theme {
+  --color-DarkNavy: #031633;
+  --color-LightNavy: #102b5b;
+  --color-Cyan: #00d1c7;
+  --color-CyanHover: #00b8af;
+  --color-SoftGray: #aab6c5;
+  --color-Border: #2d4c74;
+  --color-MainText: #d9e2ec;
+  --color-CardBg: #08204a;
+  --color-LightBg: #f8fafc;
+  --color-MintGreen: #00e5c2;
+}
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply rounded-lg px-2 py-0.5 bg-gray-400 hover:bg-gray-200 transition-colors duration-300 cursor-pointer;
+  }
+  .CyanBtn {
+    @apply bg-Cyan text-DarkNavy px-3 py-2   rounded-xl font-semibold hover:bg-CyanHover transition cursor-pointer;
+  }
+  .unavailableBtn {
+    @apply bg-gray-100 text-gray-400 px-5 py-2 rounded-xl cursor-not-allowed;
+  }
+  .TransparentNavyBtn {
+    @apply border border-Border text-MainText px-3 py-2  rounded-xl hover:bg-[#112240] transition cursor-pointer;
+  }
+  .CardDark {
+    @apply bg-CardBg border border-Border rounded-3xl p-6 w-full max-w-md shadow-2xl;
+  }
+  .CardLight {
+    @apply bg-white rounded-3xl border border-gray-200 p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300;
+  }
+  .input {
+    @apply bg-DarkNavy outline-none focus:border-Cyan text-Cyan  focus:border w-full placeholder:text-Border  px-5 py-1 rounded-md;
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto;
+  }
+}
+span,
+a {
+  display: inline-block;
+}
